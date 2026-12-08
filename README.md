@@ -1,15 +1,13 @@
-# 小芽英语 Windows 双端测试版
+# 小芽英语 Windows双端公开测试版
 
-本仓库只提供安装包和中文使用说明。
+安装包正在准备发布。
 
-[打开下载页面](https://github.com/jackkeylovve-maker/sprout-english-downloads/releases/tag/v3.0-dev.4-20261208)
+[打开版本下载页](https://github.com/jackkeylovve-maker/sprout-english-downloads/releases/tag/v3.0-dev.4-20261208-public)
 
 - 老师电脑下载 `Sprout-English-Teacher-Setup.exe`（约1.1 GB）。
 - 学生电脑下载 `Sprout-English-Student-Setup.exe`（约35 KB）。
-- 操作方法见发布附件中的PDF或Word说明书。
+- PDF和Word使用说明也在Release附件中。不要下载Source code代替安装包。
 
-师生电脑须在同一局域网。DeepTutor和本地语音环境已随教师端提供。云模型仍需联网。
+本公开版不内置任何AI密钥。需要AI功能时，请在教师启动台“AI 服务设置”填写自己的有效密钥，保存后重启教师端；费用计入所填账号。留空仍可手工出题、分发已审题和使用本地语音。DeepTutor、Python、Node和本地语音模型已经随教师端提供。
 
-当前为发布者明确授权公开分发的默认AI密钥测试版，云模型费用计入发布者账号；教师可在“AI 服务设置”替换自己的密钥或清空。后续默认密钥轮换后请使用有效配置。学生端不含密钥。
-
-这是开发测试版，生成内容需要教师审核。测试范围和剩余实机验收项目见Release说明。
+师生电脑须在同一局域网。GitHub只负责软件下载，不提供跨互联网课堂连接。生成内容需要教师审核，剩余实机验收范围见Release说明。
